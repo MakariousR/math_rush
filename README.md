@@ -1,4 +1,4 @@
-# math_solver
+# math_rush
 
 A new Flutter project.
 

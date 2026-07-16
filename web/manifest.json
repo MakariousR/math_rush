@@ -1,6 +1,6 @@
 {
-    "name": "math_solver",
-    "short_name": "math_solver",
+    "name": "math_rush",
+    "short_name": "math_rush",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
